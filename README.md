@@ -1,6 +1,6 @@
 # Web Triptych
 
-An Agent Skill for **Hermes Agent** (and any Agent Skills-compatible runtime) that orchestrates a **coordinator + 3 parallel subagents** web design sprint.
+An Agent Skill for **AI agents** that orchestrates a **coordinator + 3 parallel subagents** web design sprint.
 
 Given a user's references, mood inspiration, and site content, the coordinator packages a shared project brief and 3 distinct design directions, dispatches 3 independent subagents in parallel to build real semantic HTML + CSS prototypes, and renders lossless `@2x` PNG mockups into 3 clean side-by-side review folders — complete with developer-ready `_dev/` handoff bundles.
 
@@ -40,30 +40,20 @@ Given a user's references, mood inspiration, and site content, the coordinator p
 
 ## Installation
 
-### Hermes Agent CLI
-
-Install via direct URL (fetches `SKILL.md` and all referenced templates, references, and scripts):
-
-```bash
-hermes skills install https://raw.githubusercontent.com/gy5563/web-triptych/main/SKILL.md --category creative
-```
-
-Or via GitHub identifier:
-
-```bash
-hermes skills install gy5563/web-triptych/ --category creative
-```
-
-### Manual Clone (Hermes Agent)
-
-```bash
-git clone https://github.com/gy5563/web-triptych.git ~/.hermes/skills/creative/web-triptych
-```
-
 ### Agent Skills CLI (`skills.sh`)
+
+Install into any Agent Skills-compatible AI agent:
 
 ```bash
 npx skills add gy5563/web-triptych
+```
+
+### Manual Clone
+
+Clone this repository into your AI agent's skills directory (for example `.agents/skills/web-triptych` or `~/.agents/skills/web-triptych`):
+
+```bash
+git clone https://github.com/gy5563/web-triptych.git <your-skills-dir>/web-triptych
 ```
 
 ## Repository Contents

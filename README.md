@@ -1,4 +1,4 @@
-<h1 align="center">Web Triptych</h1>
+<h1 align="center">web-triptych</h1>
 
 <p align="center">
   <b>Design three distinct website directions in parallel with AI agents.</b><br>
